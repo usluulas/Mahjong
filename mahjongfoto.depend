@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1715774575 source:c:\users\top ulaþ\desktop\yeni klasör\mahjongfoto\main.c
+	"raylib.h"
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
+1716142860 source:c:\users\top ulaþ\desktop\mahjong\main.c
+	"raylib.h"
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
