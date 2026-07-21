@@ -3,6 +3,8 @@
 #include <stdlib.h>
 #include <time.h>
 
+//bocek ulas
+
 #define WIDTH 1600
 #define HEIGHT 900
 #define REC_WIDTH_SIZE 60
